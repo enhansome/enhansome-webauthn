@@ -512,7 +512,7 @@
             "open_issues": 11,
             "owner": "go-webauthn",
             "repo": "webauthn",
-            "stars": 1369,
+            "stars": 1371,
             "topics": [
               "ctap2",
               "fido2",
@@ -543,7 +543,7 @@
             "open_issues": 7,
             "owner": "duo-labs",
             "repo": "py_webauthn",
-            "stars": 1078,
+            "stars": 1079,
             "topics": [
               "duo",
               "fido2",
@@ -573,7 +573,7 @@
             "open_issues": 11,
             "owner": "cedarcode",
             "repo": "webauthn-ruby",
-            "stars": 780,
+            "stars": 781,
             "topics": [
               "2fa",
               "2fa-security",
@@ -608,10 +608,10 @@
             "language": "Rust",
             "license": "MPL-2.0",
             "last_commit": "2026-11-26T02:28:13Z",
-            "open_issues": 30,
+            "open_issues": 32,
             "owner": "kanidm",
             "repo": "webauthn-rs",
-            "stars": 726,
+            "stars": 727,
             "topics": [
               "security",
               "webauthn"
@@ -693,8 +693,8 @@
             "id": 134147639,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T13:17:36Z",
-            "open_issues": 13,
+            "last_commit": "2026-11-30T10:13:42Z",
+            "open_issues": 11,
             "owner": "webauthn4j",
             "repo": "webauthn4j",
             "stars": 600,
@@ -845,8 +845,8 @@
             "id": 81275777,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-24T04:06:23Z",
-            "open_issues": 7,
+            "last_commit": "2026-11-30T10:32:05Z",
+            "open_issues": 5,
             "owner": "webauthn-open-source",
             "repo": "fido2-lib",
             "stars": 448,
@@ -1375,8 +1375,8 @@
             "id": 130169332,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T08:40:45Z",
-            "open_issues": 31,
+            "last_commit": "2026-11-30T13:13:12Z",
+            "open_issues": 30,
             "owner": "Yubico",
             "repo": "libfido2",
             "stars": 756,
@@ -1430,7 +1430,7 @@
             "open_issues": 44,
             "owner": "mozilla",
             "repo": "authenticator-rs",
-            "stars": 317,
+            "stars": 318,
             "topics": [
               "hid",
               "rust",
@@ -1507,8 +1507,8 @@
             "id": 195424265,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T14:31:40Z",
-            "open_issues": 12,
+            "last_commit": "2026-11-30T10:22:32Z",
+            "open_issues": 14,
             "owner": "Yubico",
             "repo": "yubikit-android",
             "stars": 165,
@@ -1694,10 +1694,10 @@
             "language": "C",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-18T10:13:49Z",
-            "open_issues": 66,
+            "open_issues": 67,
             "owner": "polhenarejos",
             "repo": "pico-fido",
-            "stars": 1699,
+            "stars": 1704,
             "topics": [
               "cryptography",
               "fido",
@@ -1722,10 +1722,10 @@
             "language": "C",
             "license": "MIT",
             "last_commit": "2024-08-01T18:48:41Z",
-            "open_issues": 46,
+            "open_issues": 52,
             "owner": "bulwarkid",
             "repo": "virtual-fido",
-            "stars": 1432,
+            "stars": 1433,
             "topics": []
           },
           "first_seen": "2026-08-28T15:39:36.882Z"
@@ -1742,11 +1742,11 @@
             "id": 1266469959,
             "language": "Rust",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T16:55:00Z",
-            "open_issues": 21,
+            "last_commit": "2026-11-29T22:51:12Z",
+            "open_issues": 22,
             "owner": "TheMaxMur",
             "repo": "RS-Key",
-            "stars": 731,
+            "stars": 733,
             "topics": [
               "authenticator",
               "ccid",
@@ -1825,7 +1825,7 @@
             "open_issues": 28,
             "owner": "psanford",
             "repo": "tpm-fido",
-            "stars": 392,
+            "stars": 393,
             "topics": []
           },
           "first_seen": "2026-08-28T15:39:36.882Z"
@@ -2068,7 +2068,7 @@
             "open_issues": 16,
             "owner": "google",
             "repo": "OpenSK",
-            "stars": 3496,
+            "stars": 3495,
             "topics": [
               "ctap2",
               "embedded",
@@ -2103,7 +2103,7 @@
             "open_issues": 27,
             "owner": "conorpp",
             "repo": "u2f-zero",
-            "stars": 2446,
+            "stars": 2445,
             "topics": [
               "hardware",
               "security",
@@ -2504,7 +2504,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T12:33:26.237Z",
+    "last_updated": "2026-11-30T14:25:42.199Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔐 A curated list of awesome WebAuthn and Passkey resources",
@@ -2516,7 +2516,7 @@
       "open_issues": 8,
       "owner": "yackermann",
       "repo": "awesome-webauthn",
-      "stars": 1864,
+      "stars": 1865,
       "topics": [
         "authentication",
         "awesome",
