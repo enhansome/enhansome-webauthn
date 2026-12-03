@@ -19,7 +19,7 @@
             "open_issues": 15,
             "owner": "MasterKale",
             "repo": "SimpleWebAuthn",
-            "stars": 2403,
+            "stars": 2406,
             "topics": [
               "browser",
               "commonjs",
@@ -449,7 +449,7 @@
             "open_issues": 15,
             "owner": "MasterKale",
             "repo": "SimpleWebAuthn",
-            "stars": 2403,
+            "stars": 2406,
             "topics": [
               "browser",
               "commonjs",
@@ -508,7 +508,7 @@
             "id": 438441323,
             "language": "Go",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-30T18:11:46Z",
+            "last_commit": "2026-12-03T02:34:19Z",
             "open_issues": 11,
             "owner": "go-webauthn",
             "repo": "webauthn",
@@ -543,7 +543,7 @@
             "open_issues": 8,
             "owner": "duo-labs",
             "repo": "py_webauthn",
-            "stars": 1081,
+            "stars": 1082,
             "topics": [
               "duo",
               "fido2",
@@ -607,11 +607,11 @@
             "id": 180746955,
             "language": "Rust",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-30T22:56:40Z",
-            "open_issues": 30,
+            "last_commit": "2026-12-03T02:57:59Z",
+            "open_issues": 29,
             "owner": "kanidm",
             "repo": "webauthn-rs",
-            "stars": 728,
+            "stars": 729,
             "topics": [
               "security",
               "webauthn"
@@ -635,7 +635,7 @@
             "open_issues": 0,
             "owner": "passwordless-id",
             "repo": "webauthn",
-            "stars": 621,
+            "stars": 622,
             "topics": [
               "authentication",
               "passkeys",
@@ -723,8 +723,8 @@
             "id": 388284349,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-04-28T23:36:20Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-03T00:40:30Z",
+            "open_issues": 10,
             "owner": "line",
             "repo": "line-fido2-server",
             "stars": 587,
@@ -781,11 +781,11 @@
             "id": 125505498,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-19T18:47:22Z",
-            "open_issues": 36,
+            "last_commit": "2026-12-02T13:08:25Z",
+            "open_issues": 35,
             "owner": "Yubico",
             "repo": "python-fido2",
-            "stars": 553,
+            "stars": 554,
             "topics": [
               "fido2",
               "webauthn",
@@ -846,7 +846,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-12-01T04:09:22Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "webauthn-open-source",
             "repo": "fido2-lib",
             "stars": 448,
@@ -957,7 +957,7 @@
             "open_issues": 4,
             "owner": "webauthn4j",
             "repo": "webauthn4j-spring-security",
-            "stars": 223,
+            "stars": 222,
             "topics": [
               "fido",
               "fido-u2f",
@@ -968,6 +968,32 @@
               "spring-security",
               "webauthn",
               "webauthn4j-spring-security"
+            ]
+          },
+          "first_seen": "2026-08-28T15:39:36.882Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Hanko: Passkey Server",
+          "description": "FIDO2-certified passkey & WebAuthn server written in Go. Includes a JavaScript client SDK and a passkey provider for Auth.js (Next-Auth).",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "FIDO2-certified passkey server",
+            "homepage": "https://hanko.io/passkey-api",
+            "id": 695085089,
+            "language": "Go",
+            "license": "AGPL-3.0",
+            "last_commit": "2026-11-24T20:25:03Z",
+            "open_issues": 10,
+            "owner": "teamhanko",
+            "repo": "passkeys",
+            "stars": 177,
+            "topics": [
+              "fido2",
+              "go",
+              "passkeys",
+              "webauthn"
             ]
           },
           "first_seen": "2026-08-28T15:39:36.882Z"
@@ -994,32 +1020,6 @@
               "passkeys",
               "swift",
               "swift-server",
-              "webauthn"
-            ]
-          },
-          "first_seen": "2026-08-28T15:39:36.882Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Hanko: Passkey Server",
-          "description": "FIDO2-certified passkey & WebAuthn server written in Go. Includes a JavaScript client SDK and a passkey provider for Auth.js (Next-Auth).",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "FIDO2-certified passkey server",
-            "homepage": "https://hanko.io/passkey-api",
-            "id": 695085089,
-            "language": "Go",
-            "license": "AGPL-3.0",
-            "last_commit": "2026-11-24T20:25:03Z",
-            "open_issues": 10,
-            "owner": "teamhanko",
-            "repo": "passkeys",
-            "stars": 176,
-            "topics": [
-              "fido2",
-              "go",
-              "passkeys",
               "webauthn"
             ]
           },
@@ -1346,7 +1346,7 @@
             "open_issues": 15,
             "owner": "MasterKale",
             "repo": "SimpleWebAuthn",
-            "stars": 2403,
+            "stars": 2406,
             "topics": [
               "browser",
               "commonjs",
@@ -1376,10 +1376,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-12-01T15:08:50Z",
-            "open_issues": 27,
+            "open_issues": 28,
             "owner": "Yubico",
             "repo": "libfido2",
-            "stars": 756,
+            "stars": 757,
             "topics": [
               "fido2",
               "libfido2",
@@ -1401,11 +1401,11 @@
             "id": 125505498,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-19T18:47:22Z",
-            "open_issues": 36,
+            "last_commit": "2026-12-02T13:08:25Z",
+            "open_issues": 35,
             "owner": "Yubico",
             "repo": "python-fido2",
-            "stars": 553,
+            "stars": 554,
             "topics": [
               "fido2",
               "webauthn",
@@ -1507,7 +1507,7 @@
             "id": 195424265,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T16:22:16Z",
+            "last_commit": "2026-12-02T16:48:40Z",
             "open_issues": 14,
             "owner": "Yubico",
             "repo": "yubikit-android",
@@ -1694,10 +1694,10 @@
             "language": "C",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-18T10:13:49Z",
-            "open_issues": 67,
+            "open_issues": 68,
             "owner": "polhenarejos",
             "repo": "pico-fido",
-            "stars": 1707,
+            "stars": 1708,
             "topics": [
               "cryptography",
               "fido",
@@ -1742,11 +1742,11 @@
             "id": 1266469959,
             "language": "Rust",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T18:49:56Z",
+            "last_commit": "2026-12-02T22:37:56Z",
             "open_issues": 21,
             "owner": "TheMaxMur",
             "repo": "RS-Key",
-            "stars": 737,
+            "stars": 739,
             "topics": [
               "authenticator",
               "ccid",
@@ -1871,7 +1871,7 @@
             "open_issues": 21,
             "owner": "fmeum",
             "repo": "WearAuthn",
-            "stars": 286,
+            "stars": 287,
             "topics": []
           },
           "first_seen": "2026-08-28T15:39:36.882Z"
@@ -1909,8 +1909,8 @@
             "id": 307038773,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T11:07:09Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-02T02:53:42Z",
+            "open_issues": 4,
             "owner": "smlx",
             "repo": "piv-agent",
             "stars": 108,
@@ -2426,7 +2426,7 @@
             "language": "Bikeshed",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T18:59:53Z",
-            "open_issues": 117,
+            "open_issues": 119,
             "owner": "w3c",
             "repo": "webauthn",
             "stars": 1496,
@@ -2449,10 +2449,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-08T20:30:56Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "hullarb",
             "repo": "ssheasy",
-            "stars": 429,
+            "stars": 430,
             "topics": []
           },
           "first_seen": "2026-08-28T15:39:36.882Z"
@@ -2504,7 +2504,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T21:56:33.325Z",
+    "last_updated": "2026-12-03T03:05:30.921Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔐 A curated list of awesome WebAuthn and Passkey resources",
